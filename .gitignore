@@ -1,0 +1,9 @@
+firmware/Debug/
+firmware/Release/
+*.out
+*.map
+*.obj
+*.d
+*.tmp
+__pycache__/
+.DS_Store
