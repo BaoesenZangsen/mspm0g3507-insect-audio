@@ -13,12 +13,6 @@
 
 [核心亮点](#核心亮点) · [界面展示](#界面展示与交互) · [系统架构](#系统架构) · [硬件与接线](#硬件设计与接线) · [识别算法](#核心识别与抗误报算法) · [实测指标](#实机性能与测试数据) · [快速构建](#快速开始构建与烧录)
 
-<br/>
-
-<img src="docs/images/hardware_overview.jpg" alt="MSPM0G3507 昆虫鸣声合成与识别系统整机实物图" width="760"/>
-
-<sub>整机脱机运行实拍：LP-MSPM0G3507 + 课程紫色扩展板 + DY-IoT-LPB V1.0 彩屏（自识别模式实时显示蚊子图文与 844 Hz 频谱）+ DY-IOT-Stereo V1.0 音频板 + 1.65 V 偏置电路 + 有源音箱</sub>
-
 </div>
 
 ---
@@ -253,7 +247,7 @@ mspm0g3507-insect-audio/
 │   ├── build.ps1                   # TI Arm Clang 命令行一键构建脚本
 │   └── pack_assets.py              # W25Q128 外部音频与图像打包工具
 ├── docs/
-│   ├── images/                     # 整机实拍、6 幅 1:1 彩屏界面预览、系统框图/原理图/流程图与 CCS 截屏
+│   ├── images/                     # 6 幅 1:1 彩屏界面预览、系统框图/原理图/流程图与 CCS 截屏
 │   ├── wiring/                     # DY-IoT-LPB 与 DY-IOT-Stereo 模块详细接线图
 │   ├── test_records.md             # 完整实机测试数据与 12-14 定版回归记录
 │   └── troubleshooting_log.md      # 软硬件故障排查日志（BUG-01 ~ BUG-12）
